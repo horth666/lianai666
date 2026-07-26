@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f1ea">
+  <meta name="description" content="你的恋爱人格：用15个问题，探索隐藏的恋爱模式。">
+  <title>你的恋爱人格 | LOVE PERSONALITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="screen home-screen is-active" id="homeScreen" aria-labelledby="heroTitle">
+      <header class="brand-bar">
+        <a class="brand" href="#" aria-label="你的恋爱人格首页">
+          <span class="brand-en">LOVE PERSONALITY</span>
+          <span class="brand-cn">你的恋爱人格</span>
+        </a>
+        <span class="edition">NO. 01</span>
+      </header>
+
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> PRIVATE LOVE ARCHIVE</p>
+          <h1 id="heroTitle">你如何爱一个人，<br>藏在你的选择里</h1>
+          <p class="hero-subtitle">15个问题，探索你的隐藏恋爱模式</p>
+          <button class="primary-button" id="startButton" type="button">
+            <span>开始测试</span>
+            <img src="assets/icons/arrow-up-right.svg" alt="" aria-hidden="true">
+          </button>
+        </div>
+
+        <div class="archive-visual" aria-hidden="true">
+          <div class="halo halo-one"></div>
+          <div class="halo halo-two"></div>
+          <div class="envelope">
+            <div class="envelope-flap"></div>
+            <div class="letter">
+              <span class="letter-label">CONFIDENTIAL</span>
+              <span class="letter-rule"></span>
+              <span class="letter-title">LOVE<br>PROFILE</span>
+              <span class="letter-note">A private record<br>of how you love.</span>
+              <span class="letter-sign">Yours, always</span>
+            </div>
+          </div>
+          <div class="archive-folder">
+            <span class="folder-index">LP / 001</span>
+            <div class="folder-line"></div>
+            <span class="folder-title">恋爱人格<br>私人档案</span>
+            <span class="folder-mark">✦</span>
+          </div>
+          <svg class="heart-line" viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 102C42 78 62 139 91 114C117 91 78 51 108 36C139 19 143 67 154 83C168 104 192 92 205 68" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M108 36C114 25 124 18 135 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+          <div class="wax-seal">L</div>
+        </div>
+      </div>
+
+      <div class="hero-facts" aria-label="测试信息">
+        <div class="fact"><strong>15</strong><span>个问题</span></div>
+        <div class="fact"><strong>3</strong><span>分钟左右</span></div>
+        <div class="fact"><strong>01</strong><span>专属恋爱档案</span></div>
+      </div>
+      <p class="privacy-note">答案仅用于本次测试 · 无需登录 · 本地生成</p>
+    </section>
+
+    <section class="screen quiz-screen" id="quizScreen" aria-labelledby="questionTitle" aria-hidden="true">
+      <header class="quiz-header">
+        <button class="icon-button" id="backButton" type="button" aria-label="返回上一题">
+          <img src="assets/icons/arrow-left.svg" alt="" aria-hidden="true">
+        </button>
+        <div class="quiz-brand">
+          <span>LOVE PROFILE</span>
+          <small>PRIVATE TEST</small>
+        </div>
+        <span class="progress-count"><b id="currentQuestion">01</b> / <span id="totalQuestions">15</span></span>
+      </header>
+
+      <div class="progress-track" aria-hidden="true"><span id="progressBar"></span></div>
+
+      <div class="quiz-content">
+        <div class="question-meta">
+          <span id="questionChapter">靠近</span>
+          <span class="question-index" id="questionIndex">QUESTION 01</span>
+        </div>
+        <div class="question-wrap" id="questionWrap">
+          <h2 id="questionTitle"></h2>
+          <p class="question-hint">凭第一直觉选择，更接近真实的你</p>
+          <div class="options" id="optionsList" role="group" aria-label="答案选项"></div>
+        </div>
+      </div>
+
+      <footer class="quiz-footer">
+        <span>LOVE PERSONALITY © 2026</span>
+        <span class="quiz-footer-line"></span>
+        <span id="answeredCount">0 ANSWERED</span>
+      </footer>
+    </section>
+
+    <section class="screen result-screen" id="resultScreen" aria-labelledby="resultTitle" aria-hidden="true">
+      <div class="result-pages" id="resultPages"></div>
+      <nav class="result-dots" id="resultDots" aria-label="报告页码"></nav>
+      <button class="result-next" id="resultNext" type="button" aria-label="阅读下一页">
+        <span>继续阅读</span>
+        <img src="assets/icons/chevron-down.svg" alt="" aria-hidden="true">
+      </button>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="questions.js"></script>
+  <script src="results.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
